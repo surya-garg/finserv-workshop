@@ -1,0 +1,7 @@
+langchain_core
+langchain
+langgraph
+langchain-aws
+langchain-anthropic
+fiddler-langgraph
+pydantic>=2.0.0
