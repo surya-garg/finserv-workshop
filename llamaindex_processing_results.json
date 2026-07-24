@@ -1,0 +1,120 @@
+{
+  "drivers_license_ca_kyc2024003.pdf": {
+    "doc_type": "drivers_license",
+    "markdown_length": 323,
+    "structured": {
+      "full_name": "MARTINEZ, ELENA SOFIA",
+      "date_of_birth": "03/14/1995",
+      "license_number": "D1234567",
+      "address": "456 Palm Drive, Los Angeles, CA 90001",
+      "state": "California",
+      "issue_date": "01/20/2023",
+      "expiry_date": "03/14/2028"
+    }
+  },
+  "passport_ru_kyc2024002.pdf": {
+    "doc_type": "passport",
+    "markdown_length": 496,
+    "structured": {
+      "full_name": "VIKTOR ALEKSANDROVICH PETROV",
+      "date_of_birth": "03 NOV 1972",
+      "passport_number": "72 5567890",
+      "nationality": "RUSSIAN FEDERATION",
+      "issue_date": "20 JAN 2020",
+      "expiry_date": "19 JAN 2030",
+      "issuing_authority": "FMS RUSSIA",
+      "sex": "M",
+      "place_of_birth": "MOSCOW"
+    }
+  },
+  "passport_us_kyc2024001.pdf": {
+    "doc_type": "passport",
+    "markdown_length": 494,
+    "structured": {
+      "full_name": "SARAH JANE WILLIAMS",
+      "date_of_birth": "22 JUL 1988",
+      "passport_number": "567891234",
+      "nationality": "UNITED STATES",
+      "issue_date": "15 MAR 2021",
+      "expiry_date": "14 MAR 2031",
+      "issuing_authority": "US DEPARTMENT OF STATE",
+      "sex": "F",
+      "place_of_birth": "DALLAS, TEXAS"
+    }
+  },
+  "passport_us_kyc2024002.pdf": {
+    "doc_type": "passport",
+    "markdown_length": 503,
+    "structured": {
+      "full_name": "VIKTOR ALEKSANDROVICH PETROV",
+      "date_of_birth": "03 NOV 1972",
+      "passport_number": "891234567",
+      "nationality": "UNITED STATES",
+      "issue_date": "10 JUN 2022",
+      "expiry_date": "09 JUN 2032",
+      "issuing_authority": "US DEPARTMENT OF STATE",
+      "sex": "M",
+      "place_of_birth": "NEW YORK, NY"
+    }
+  },
+  "bank_statement_kyc2024003.pdf": {
+    "doc_type": "bank_statement",
+    "markdown_length": 497,
+    "structured": {
+      "account_holder": "Elena S. Martinez",
+      "address": "456 Palm Drive, Los Angeles, CA 90001",
+      "bank_name": "CHASE",
+      "account_number": "****8912",
+      "statement_period": "Sep 1 - Sep 30, 2024",
+      "opening_balance": 5420.33,
+      "closing_balance": 7215.67
+    }
+  },
+  "utility_bill_kyc2024001.pdf": {
+    "doc_type": "utility_bill",
+    "markdown_length": 526,
+    "structured": {
+      "account_holder": "Sarah Williams",
+      "service_address": "1234 Oak Street, Austin, TX 78701",
+      "provider": "AUSTIN ENERGY",
+      "bill_date": "October 1, 2024",
+      "amount_due": 142.5,
+      "account_number": "****4521"
+    }
+  },
+  "utility_bill_kyc2024002.pdf": {
+    "doc_type": "utility_bill",
+    "markdown_length": 551,
+    "structured": {
+      "account_holder": "Viktor Petrov",
+      "service_address": "9800 Wilshire Blvd, Beverly Hills, CA 90212",
+      "provider": "SOUTHERN CALIFORNIA EDISON",
+      "bill_date": "October 15, 2024",
+      "amount_due": 387.2,
+      "account_number": "****7890"
+    }
+  },
+  "employment_letter_kyc2024003.pdf": {
+    "doc_type": "employment_letter",
+    "markdown_length": 463,
+    "structured": {
+      "employee_name": "Elena Sofia Martinez",
+      "employer": "Pacific Health Systems",
+      "title": "Registered Nurse",
+      "start_date": "June 15, 2020",
+      "annual_salary": 92000.0
+    }
+  },
+  "pay_stub_kyc2024001.pdf": {
+    "doc_type": "pay_stub",
+    "markdown_length": 492,
+    "structured": {
+      "employee_name": "Sarah J. Williams",
+      "employer": "TechCorp Inc.",
+      "pay_period": "Oct 1-15, 2024",
+      "gross_pay": 5576.92,
+      "net_pay": 3892.15,
+      "employee_id": "EMP-2019-0847"
+    }
+  }
+}

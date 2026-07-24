@@ -1,0 +1,6 @@
+{
+  "agent_runtime_id": "kyc_onboarding_langgraph_agent-M8dRFoGTU4",
+  "agent_runtime_arn": "arn:aws:bedrock-agentcore:us-west-2:645283832661:runtime/kyc_onboarding_langgraph_agent-M8dRFoGTU4",
+  "agent_name": "kyc_onboarding_langgraph_agent",
+  "ecr_uri": "645283832661.dkr.ecr.us-west-2.amazonaws.com/kyc-onboarding-langgraph-repo:latest"
+}

@@ -1,0 +1,6 @@
+{
+  "agent_runtime_id": "fraud_detection_langgraph_agent-xJvNP8EjK1",
+  "agent_runtime_arn": "arn:aws:bedrock-agentcore:us-west-2:645283832661:runtime/fraud_detection_langgraph_agent-xJvNP8EjK1",
+  "agent_name": "fraud_detection_langgraph_agent",
+  "ecr_uri": "645283832661.dkr.ecr.us-west-2.amazonaws.com/fraud-detection-langgraph-repo:latest"
+}

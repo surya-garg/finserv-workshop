@@ -1,0 +1,6 @@
+{
+  "agent_runtime_id": "kyc_document_llamaindex_agent-6D5I6x8foo",
+  "agent_runtime_arn": "arn:aws:bedrock-agentcore:us-west-2:645283832661:runtime/kyc_document_llamaindex_agent-6D5I6x8foo",
+  "agent_name": "kyc_document_llamaindex_agent",
+  "ecr_uri": "645283832661.dkr.ecr.us-west-2.amazonaws.com/kyc-document-llamaindex-repo:latest"
+}

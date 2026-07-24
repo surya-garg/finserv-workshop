@@ -1,0 +1,6 @@
+{
+  "TransactionPatternsKBId": "4EMSIEBGOR",
+  "ComplianceRegulationsKBId": "RCL3U9HUB1",
+  "FraudCollectionARN": "arn:aws:aoss:us-west-2:645283832661:collection/mzlv80el8tivpbi52fl8",
+  "FraudCollectionURL": "https://mzlv80el8tivpbi52fl8.us-west-2.aoss.amazonaws.com/_dashboards"
+}
